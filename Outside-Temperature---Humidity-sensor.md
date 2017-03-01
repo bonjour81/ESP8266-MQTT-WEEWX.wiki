@@ -1,14 +1,14 @@
 Sensor is HDC1080 for superior accuracy compared to common sensors (DHT22...)
 
 ### Technical summary 
-Interface: I²C  
+Interface: **I²C**  
 Voltage range: 2.7-5.5V
 
 Temperature measurement range: -40/+125°C  
-Temperature accuracy: ±0.2°C typ ±0.4°Cmax (5°C < TA< 60°C)  
+Temperature accuracy: **±0.2°C typ** ±0.4°Cmax (5°C < TA< 60°C)  
 
 Humidity measurement range: 0-100%RH  
-Humidity Accuracy (Typ): ±2%RH  
+Humidity Accuracy (Typ): **±2%RH**  
 Temperature range of humidity measurement:-20/+70°C  
 
 See more details in datasheet  
