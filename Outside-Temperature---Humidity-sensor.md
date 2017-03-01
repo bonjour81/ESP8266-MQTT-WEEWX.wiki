@@ -13,5 +13,8 @@ Sensor is HDC1080 for superior accuracy compared to common sensors (DHT22...)
 
 ### Links:
 [HDC1080 on TI website](http://www.ti.com/product/HDC1080)
+
 [HDC1080 Datasheet](http://www.ti.com/lit/gpn/hdc1080)
+
 [HDC1080 Arduino library](https://github.com/closedcube/ClosedCube_HDC1080_Arduino)
+
