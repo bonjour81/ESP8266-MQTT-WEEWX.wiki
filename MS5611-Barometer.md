@@ -1,4 +1,6 @@
+Barometer is using MS5611 for superior accuracy compared to common sensors (BMP280...)
 
+### Technical summary
 
 
 
@@ -11,6 +13,6 @@
 
 [MS5611 Datasheet](http://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Data+Sheet%7FMS5611-01BA03%7FB%7Fpdf%7FEnglish%7FENG_DS_MS5611-01BA03_B.pdf%7FCAT-BLPS0036)
 
-Libraries:
+Libraries:  
 https://github.com/gronat/MS5611  
 https://github.com/jarzebski/Arduino-MS5611  
