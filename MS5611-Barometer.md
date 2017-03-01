@@ -1,9 +1,9 @@
 Barometer is using MS5611 for superior accuracy compared to common sensors (BMP280...)
 
 ### Technical summary
-Interface: I²C
-Voltage range: 2.7-5.5V
-Total Error Band, no autozero, at 25°C, 700..1100 mbar: **±1.5mBar**
+Interface: I²C  
+Voltage range: 1.8-3.6V  
+Total Error Band, no autozero, at 25°C, 700..1100 mbar: **±1.5mBar**  
 
 
 
