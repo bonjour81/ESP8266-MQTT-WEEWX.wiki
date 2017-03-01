@@ -3,7 +3,8 @@
 Sensor is HDC1080 for superior accuracy compared to common sensors (DHT22...)
 
 ## Technical summary
-
+|Topic                                         | Data   |
+| --- | --- |
 |Relative Humidity Accuracy (Typ) (%RH)        |±2   	|
 |Relative Humidity Operating Range (Typ) (%RH) |0 - 100 |  	
 |Temperature Accuracy (Typ) (°C)               |±0.2    |
