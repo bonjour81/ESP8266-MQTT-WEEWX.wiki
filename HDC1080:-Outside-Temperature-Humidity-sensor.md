@@ -1,7 +1,7 @@
 Sensor is HDC1080 for superior accuracy compared to common sensors (DHT22...)
 
 ### Technical summary 
-Interface: **I²C** address: **0x40**
+Interface: **I²C** address: **0x40**  
 Voltage range: 2.7-5.5V
 
 Temperature measurement range: -40/+125°C  
