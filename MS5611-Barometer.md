@@ -6,7 +6,7 @@ Voltage range: 1.8-3.6V
 Total Error Band, no autozero, at 25°C, 700..1100 mbar: **±1.5mBar**  
 
 ### Important information  
-Please note the sensor give the absolute pressure measurement a your location.  
+:bangbang: Note the sensor give the absolute pressure measurement a your location.  
 Usual pressure used for weather information is normalized at sea level.  
 Then, the measurement has to be compensated with altitude to be used for weather information.  
 
