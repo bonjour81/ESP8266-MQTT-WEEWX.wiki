@@ -12,3 +12,4 @@
 
 # Links
 
+1. [HMC5883 Compass (optionnal for automatic calibration of wind direction ?](https://github.com/jarzebski/Arduino-HMC5883L/blob/master/HMC5883L_compensation_MPU6050/HMC5883L_compensation_MPU6050.ino)
