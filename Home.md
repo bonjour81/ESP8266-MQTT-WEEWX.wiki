@@ -4,7 +4,11 @@
 
 2. [[MS5611 Barometer|MS5611 Barometer]]  
 
+3. [[Inspeed Vector anemometer|Inspeed Vector anemometer]]  
 
+4. [[Wind direction sensor|Wind direction sensor]]  
+
+5. [[Rainwise Rainew 111 gauge|Rainwise Rainew 111 gauge]]  
 
 # Links
 
