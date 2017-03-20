@@ -8,9 +8,8 @@ it has no dead angle compared to potentiometer.
 ### Vane
 
 A Davis spare vane can be used.
-I has a 6.35mm bushing ( round and D shape versions available ).
-![davis vane](http://www.weatherspares.co.uk/ekmps/shops/43f82b/images/davis-vantage-pro2-wind-vane-284-p[ekm]306x306[ekm].jpg)
-
+I has a 6.35mm bushing (round and D shape versions available).  
+![davis vane](http://www.weatherspares.co.uk/ekmps/shops/43f82b/images/davis-vantage-pro2-wind-vane-284-p[ekm]306x306[ekm].jpg)  
 
 ### Links
 
