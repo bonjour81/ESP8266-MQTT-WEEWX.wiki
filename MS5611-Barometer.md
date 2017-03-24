@@ -17,9 +17,9 @@ A simple python script is available here https://github.com/bonjour81/ESP8266-MQ
 This script can be added in crontab for regular measurement.
 example:
 set the script as executable  
-`chmod +x MS5611-MQTT-WEEWX`  
+`chmod +x ms5611`  
 add this in /etc/crontab :  
-`*/5 * *   *   *   your_user_name  /home/username/MS5611-MQTT-WEEWX`  
+`*/5 * *   *   *   your_user_name  /home/username/ms5611`  
 You may adapt the path to your system.  
 
 ### Links
