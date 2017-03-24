@@ -1,4 +1,5 @@
 Wind speed measurement will be done using [an Inspeed Vortex anemometer](http://www.inspeed.com/anemometers/Vortex_Wind_Sensor.asp)  
+![inspeed vortex anemometer](http://www.inspeed.com/images/Vortex2_Web_cropped_med.jpg)
 
 ### Technical summary
 
