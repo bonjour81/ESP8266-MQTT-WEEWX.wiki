@@ -1,5 +1,14 @@
 # Welcome to the ESP8266-MQTT-WEEWX wiki!
 
+This project will use MQTT (IoT transmission protocol) to get and transmit sensors data to weeWX.
+weeWX will take care of the database and report generation.
+
+weeWX and MQTT server (mosquitto) will be setup on an [orange pi](www.orangepi.com) PC PLUS (low cost raspberry pi-like)
+
+Sensor will be connected to the orange pi (barometer) or to the wifi network using very low cost ESP8266 boards.
+
+Sensors will be:
+
 1. [[HDC1080 Outside Temperature / Humidity sensor|HDC1080: Outside Temperature Humidity sensor]]
 
 2. [[MS5611 Barometer|MS5611 Barometer]]  
@@ -8,8 +17,9 @@
 
 4. [[Wind direction sensor|Wind direction sensor]]  
 
-5. [[Rainwise Rainew 111 gauge|Rainwise Rainew 111 gauge]]  
+5. [[Davis 7852M tipping bucket rain gauge|Davis 7852M tipping bucket rain gauge]]  
 
 # Links
 
-1. [HMC5883 Compass (optionnal for automatic calibration of wind direction ?)](https://github.com/jarzebski/Arduino-HMC5883L/blob/master/HMC5883L_compensation_MPU6050/HMC5883L_compensation_MPU6050.ino)
+1. [weeWX](http://www.weewx.com/)
+2. [HMC5883 Compass (optionnal for automatic calibration of wind direction ?)](https://github.com/jarzebski/Arduino-HMC5883L/blob/master/HMC5883L_compensation_MPU6050/HMC5883L_compensation_MPU6050.ino)
