@@ -3,7 +3,7 @@
 This project will use MQTT (IoT transmission protocol) to get and transmit sensors data to weeWX.
 weeWX will take care of the database and report generation.
 
-weeWX and MQTT server (mosquitto) will be setup on an [orange pi](www.orangepi.com) PC PLUS (low cost raspberry pi-like)
+weeWX and MQTT server ([mosquitto](https://mosquitto.org/)) will be setup on an [orange pi](www.orangepi.com) PC PLUS (low cost raspberry pi-like)
 
 Sensor will be connected to the orange pi (barometer) or to the wifi network using very low cost ESP8266 boards.
 
