@@ -20,6 +20,7 @@ M* echanical Angle: 0-360° (No stop)
 * Protection Class: IP40  
 * Mechanical Life:> 50 million revolutions  
 * Weight: 36g  
+  
 ![hall sensor](http://i.ebayimg.com/00/s/NjMwWDgwMA==/z/IDcAAOSwNRlYJCWJ/$_58.JPG)
 
 
