@@ -39,7 +39,7 @@ Some improvement are possible here by replacing the 5V boost by a 3.3V powersupp
 The efficiency would be improved compared to boost to 5V then LDO from 5 to 3.3V (on the wemos board).
 
 ### Datasheets
-[PCF8583 Counter](www.nxp.com/documents/data_sheet/PCF8583.pdf)
+[PCF8583 Counter](www.nxp.com/documents/data_sheet/PCF8583.pdf)  
 [HDC1010 T/H sensor](http://www.ti.com/lit/ds/symlink/hdc1010.pdf)
 
 
