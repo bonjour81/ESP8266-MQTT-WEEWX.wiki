@@ -18,3 +18,15 @@ Arduino library exists to read and clear the counter.
 ### HDC1010.
 
 HDC1010 is a high accuracy T & H sensor from TI. It is similar to HDC1080 except dust protection has been improved.  
+
+
+### LIPO Rider
+
+This board integrated a special lithium batteries charger for solar panel.  
+It integrate a so called "MPPT" function (maximum power point tracking).
+This function is made to deal with solar panel: it will take as much power as possible from solar panel to charge the battery.  
+The LIPO rider also integrate a boost to deliver 5V from the 3.7V battery.
+
+Some improvement are possible here by replacing the 5V boost by a 3.3V powersupply (buck boost?) that can handle battery voltage as input.
+The efficiency would be improved compared to boost to 5V then LDO from 5 to 3.3V (on the wemos board).
+
