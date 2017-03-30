@@ -9,6 +9,8 @@ Temperature, Humidity & Rain will be handled by a single ESP8266, supply by Li-i
 A Wemos D1 mini pro will be used as ESP8266 wifi.
 I will periodically get T&H values from HDC1010 and read the count of tipping bucket from PCF8583.
 
+D0 (GPIO16) has to be connected to RST to use the energy saving 'deepsleep' mode.  
+
 ### 3.PCF8583 & Davis 7852M rain gauge
 
 PCF8583 is a RTC IC from NXP.  
