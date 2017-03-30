@@ -19,6 +19,9 @@ Sensors will be:
 
 5. [[Davis 7852M tipping bucket rain gauge|Davis 7852M tipping bucket rain gauge]]  
 
+# Architecture
+![bloc diagram](http://www.meteosaintsulpice.fr/mqtt/mqtt_weewx.svg)
+
 # Links
 
 1. [weeWX](http://www.weewx.com/)
