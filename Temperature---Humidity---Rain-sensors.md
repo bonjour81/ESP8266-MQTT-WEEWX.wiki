@@ -38,6 +38,13 @@ The LIPO rider also integrate a boost to deliver 5V from the 3.7V battery.
 Some improvement are possible here by replacing the 5V boost by a 3.3V powersupply (buck boost?) that can handle battery voltage as input.
 The efficiency would be improved compared to boost to 5V then LDO from 5 to 3.3V (on the wemos board).
 
+### Datasheets
+[PCF8583 Counter](www.nxp.com/documents/data_sheet/PCF8583.pdf)
+[HDC1010 T/H sensor](http://www.ti.com/lit/ds/symlink/hdc1010.pdf)
+
+
+
 ### Links
-[PCF8583 Arduino lib including event counter function](https://bitbucket.org/xoseperez/pcf8583)
-[Some useful information about rain gauge](http://www.wetter-garching.de/howto.html)
+[PCF8583 Arduino lib including event counter function](https://bitbucket.org/xoseperez/pcf8583)  
+[Some useful information about rain gauge](http://www.wetter-garching.de/howto.html)  
+
