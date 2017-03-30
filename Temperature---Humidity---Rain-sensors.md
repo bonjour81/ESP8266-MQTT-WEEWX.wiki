@@ -9,11 +9,17 @@ Temperature, Humidity & Rain will be handled by a single ESP8266, supply by Li-i
 A Wemos D1 mini pro will be used as ESP8266 wifi.
 I will periodically get T&H values from HDC1010 and read the count of tipping bucket from PCF8583.
 
-### PCF8583
+### PCF8583 & Davis 7852M rain gauge
 
-This is a RTC IC from NXP.  
+PCF8583 is a RTC IC from NXP.  
 It can be used as a counter by removing the crystal and use crystal pin as counter input.  
-Arduino library exists to read and clear the counter.  
+[Arduino library exists to read and clear the counter](https://bitbucket.org/xoseperez/pcf8583).  
+
+Connexion of the rain gauge to PCF8583 and ESP8266:
+![rain_details](http://www.meteosaintsulpice.fr/mqtt/rain_details.svg)
+
+Read the count can be done by RTC.getCount(); re-init can be done by RTC.setCount(0);
+
 
 ### HDC1010.
 
