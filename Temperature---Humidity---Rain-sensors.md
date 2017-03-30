@@ -1,15 +1,15 @@
 Temperature, Humidity & Rain will be handled by a single ESP8266, supply by Li-ion battery & Solar panel
 
-### Architecture
+### 1.Architecture
 ![TH rain bloc diagram](http://www.meteosaintsulpice.fr/mqtt/TH_rain_sensor.svg)
 
 
-### ESP8266
+### 2.ESP8266
 
 A Wemos D1 mini pro will be used as ESP8266 wifi.
 I will periodically get T&H values from HDC1010 and read the count of tipping bucket from PCF8583.
 
-### PCF8583 & Davis 7852M rain gauge
+### 3.PCF8583 & Davis 7852M rain gauge
 
 PCF8583 is a RTC IC from NXP.  
 It can be used as a counter by removing the crystal and use crystal pin as counter input.  
@@ -21,12 +21,12 @@ Connexion of the rain gauge to PCF8583 and ESP8266:
 Read the count can be done by RTC.getCount(); re-init can be done by RTC.setCount(0);
 
 
-### HDC1010.
+### 4.HDC1010.
 
 HDC1010 is a high accuracy T & H sensor from TI. It is similar to HDC1080 except dust protection has been improved.  
 
 
-### LIPO Rider
+### 5.LIPO Rider
 
 This board integrated a special lithium batteries charger for solar panel.  
 It integrate a so called "MPPT" function (maximum power point tracking).
@@ -36,3 +36,6 @@ The LIPO rider also integrate a boost to deliver 5V from the 3.7V battery.
 Some improvement are possible here by replacing the 5V boost by a 3.3V powersupply (buck boost?) that can handle battery voltage as input.
 The efficiency would be improved compared to boost to 5V then LDO from 5 to 3.3V (on the wemos board).
 
+### Links
+[PCF8583 Arduino lib including event counter function](https://bitbucket.org/xoseperez/pcf8583)
+[Some useful information about rain gauge](http://www.wetter-garching.de/howto.html)
