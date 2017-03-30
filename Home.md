@@ -19,16 +19,16 @@ Sensors will be:
 
 5. [[Davis 7852M tipping bucket rain gauge|Davis 7852M tipping bucket rain gauge]]  
 
-# Architecture
+## 1.Architecture
 ![bloc diagram](http://www.meteosaintsulpice.fr/mqtt/mqtt_weewx.svg)
 
-# Outside Temperature, Humidity and Rain gauge area.
+## 2.Outside Temperature, Humidity and Rain gauge area.
 A single ESP8266 will manage the 3 measurements
 [[Temperature Humidity Rain sensors|Temperature Humidity Rain sensors]]  
 
+## 3.Wind area (speed & direction)
 
-
-# Links
+## 4.Links
 
 1. [weeWX](http://www.weewx.com/)
 2. [HMC5883 Compass (optionnal for automatic calibration of wind direction ?)](https://github.com/jarzebski/Arduino-HMC5883L/blob/master/HMC5883L_compensation_MPU6050/HMC5883L_compensation_MPU6050.ino)
