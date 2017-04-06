@@ -1,11 +1,11 @@
 Barometer is using MS5611 for superior accuracy compared to common sensors (BMP280...)
 
-### Technical summary
+### 1. Technical summary
 Interface: I²C  
 Voltage range: 1.8-3.6V  
 Total Error Band, no autozero, at 25°C, 700..1100 mbar: **±1.5mBar**  
 
-### Important information  
+### 2. Important information  
 :bangbang: Note the sensor give the absolute pressure measurement at your location.  
 Usual pressure used for weather information is normalized at sea level. 
 Then, the measurement has to be compensated with altitude to be used for weather information. :bangbang: 
@@ -22,11 +22,11 @@ add this in /etc/crontab :
 `*/5 * *   *   *   your_user_name  /home/username/ms5611`  
 You may adapt the path to your system.  
 
-### Connexion to OrangePi
+### 3. Connexion to OrangePi
 
 ![orangepi_ms5611](http://www.meteosaintsulpice.fr/mqtt/orangepi_ms5611.svg)
 
-### OrangePi 40pin header pinout
+### 4. OrangePi 40pin header pinout
 
 ![40pin header](http://www.meteosaintsulpice.fr/mqtt/orange-pi-plus-5.png)
 
