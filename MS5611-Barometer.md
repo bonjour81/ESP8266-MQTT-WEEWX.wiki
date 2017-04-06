@@ -6,9 +6,9 @@ Voltage range: 1.8-3.6V
 Total Error Band, no autozero, at 25°C, 700..1100 mbar: **±1.5mBar**  
 
 ### Important information  
-:bangbang: Note the sensor give the absolute pressure measurement a your location.  
-Usual pressure used for weather information is normalized at sea level.  
-Then, the measurement has to be compensated with altitude to be used for weather information.  
+:bangbang: Note the sensor give the absolute pressure measurement at your location.  
+Usual pressure used for weather information is normalized at sea level. 
+Then, the measurement has to be compensated with altitude to be used for weather information. :bangbang: 
 
 A simple formula is to add 1mbar / 8.36meter then barometer(mbar) = pressure(mbar) + altitude(meter) / 8.36(mbar) 
 
