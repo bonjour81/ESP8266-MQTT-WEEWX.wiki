@@ -22,6 +22,15 @@ add this in /etc/crontab :
 `*/5 * *   *   *   your_user_name  /home/username/ms5611`  
 You may adapt the path to your system.  
 
+### Connexion to OrangePi
+
+![orangepi_ms5611](http://www.meteosaintsulpice.fr/mqtt/orangepi_ms5611.svg)
+
+### OrangePi 40pin header pinout
+
+![40pin header](http://www.meteosaintsulpice.fr/mqtt/orange-pi-plus-5.png)
+
+
 ### Links
 
 [MS5611 on TE website](http://www.te.com/usa-en/product-CAT-BLPS0036.html)  
