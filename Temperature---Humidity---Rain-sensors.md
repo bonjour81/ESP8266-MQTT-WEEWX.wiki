@@ -12,8 +12,8 @@ I will periodically get T&H values from HDC1010 and read the count of tipping bu
 D0 (GPIO16) has to be connected to RST to use the energy saving 'deepsleep' mode.  
 
 ### 3.PCF8583 & Davis 7852M rain gauge
-
-PCF8583 is a RTC IC from NXP.  
+The rain gauge is a [[Davis 7852M|Davis-7852M-tipping-bucket-rain-gauge]]
+The tipping counter is a PCF8583 RTC IC from NXP.  
 It can be used as a counter by removing the crystal and use crystal pin as counter input.  
 [Arduino library exists to read and clear the counter](https://bitbucket.org/xoseperez/pcf8583).  
 
