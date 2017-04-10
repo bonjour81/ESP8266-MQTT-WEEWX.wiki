@@ -17,7 +17,8 @@ The tipping counter is a PCF8583 RTC IC from NXP.
 It can be used as a counter by removing the crystal and use crystal pin as counter input.  
 [Arduino library exists to read and clear the counter](https://bitbucket.org/xoseperez/pcf8583).  
 
-Connexion of the rain gauge to PCF8583 and ESP8266:
+Connexion of the rain gauge to PCF8583 and ESP8266:  
+  
 ![rain_details](http://www.meteosaintsulpice.fr/mqtt/rain_details.svg)
 
 Read the count can be done by RTC.getCount(); re-init can be done by RTC.setCount(0);
