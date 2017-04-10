@@ -9,7 +9,7 @@ Sensor will be connected to the orange pi (barometer) or to the wifi network usi
 
 Sensors will be:
 
-1. [[HDC1080 Outside Temperature / Humidity sensor|HDC1080: Outside Temperature Humidity sensor]]
+1. [[HDC1080 HDC1010: Outside Temperature Humidity sensor|HDC1080 HDC1010: Outside Temperature Humidity sensor]]
 
 2. [[MS5611 Barometer|MS5611 Barometer]]  
 
