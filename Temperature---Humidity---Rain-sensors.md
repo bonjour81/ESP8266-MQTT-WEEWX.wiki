@@ -21,7 +21,7 @@ Connexion of the rain gauge to PCF8583 and ESP8266:
   
 ![rain_details](http://www.meteosaintsulpice.fr/mqtt/rain_details.svg)
 
-Read the count can be done by RTC.getCount(); re-init can be done by RTC.setCount(0);
+Read the count can be done by **RTC.getCount()**; re-init can be done by **RTC.setCount(0)**;
 
 
 ### 4.HDC1010.
