@@ -1,4 +1,4 @@
-Sensor is HDC1080 for superior accuracy compared to common sensors (DHT22...)
+Sensor is HDC1080 (or HDC1010) for superior accuracy compared to common sensors (DHT22...)
 
 ### Technical summary 
 Interface: **I²C** address: **0x40**  
