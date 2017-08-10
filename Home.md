@@ -7,7 +7,7 @@ weeWX and MQTT server ([mosquitto](https://mosquitto.org/)) will be setup on an 
 
 Sensor will be connected to the orange pi (barometer) or to the wifi network using very low cost ESP8266 boards.
 
-Sensors will be:
+Sensors:
 
 1. [[HDC1080/HDC1010: Outside Temperature Humidity sensor|HDC1080-HDC1010:-Outside-Temperature-Humidity-sensor]]
 
