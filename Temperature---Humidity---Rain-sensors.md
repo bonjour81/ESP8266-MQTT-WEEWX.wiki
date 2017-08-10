@@ -48,4 +48,4 @@ The efficiency would be improved compared to boost to 5V then LDO from 5 to 3.3V
 ### Links
 [PCF8583 Arduino lib including event counter function](https://bitbucket.org/xoseperez/pcf8583)  
 [Some useful information about rain gauge](http://www.wetter-garching.de/howto.html)  
-
+[LiPo Rider informations](https://www.seeedstudio.com/Lipo-Rider-v1.3-p-2403.html)  
