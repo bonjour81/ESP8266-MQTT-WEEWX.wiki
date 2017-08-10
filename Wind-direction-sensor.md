@@ -28,7 +28,7 @@ M* echanical Angle: 0-360° (No stop)
 
 A Davis spare vane can be used.
 I has a 6.35mm bushing (round and D shape versions available).  
-![davis vane](http://www.weatherspares.co.uk/ekmps/shops/43f82b/images/davis-vantage-pro2-wind-vane-284-p[ekm]306x306[ekm].jpg)  
+![davis vane](http://www.davisnet.com/wp-content/uploads/2015/05/07906_01-550x380.jpg)  
 
 ### Links
 
